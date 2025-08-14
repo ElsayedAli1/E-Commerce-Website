@@ -1,0 +1,11 @@
+﻿
+@{
+    var categories = ViewBag.Categories as List<Category>;
+    var reviews = ViewBag.Reviews as List<Review>;
+}
+
+<!-- ✅ عرض الكاتيجوري -->
+@await Html.PartialAsync("_CategorySection", categories)
+
+<!-- ✅ عرض الريفيوز -->
+@await Html.PartialAsync("_ReviewSection", reviews)

@@ -1,0 +1,32 @@
+﻿@model IEnumerable<Review>
+
+<section id="team" class="team section">
+    <div class="container section-title" data-aos="fade-up">
+        <h2>اراء العملاء</h2>
+        <p>تعرف على آراء عملائنا</p>
+    </div>
+    <div class="col-12 text-center mb-3">
+        <a asp-controller="Reveiw" asp-action="New" class="btn" style="background-color: #6f42c1; color: white;">
+            <i class="bi bi-plus"></i> &nbsp; اضافة رائ
+        </a>
+    </div>
+    <div class="container">
+        <div class="d-flex overflow-auto gap-3 pb-3" style="scroll-snap-type: x mandatory;">
+            @foreach (var item in Model)
+            {
+                <div class="flex-shrink-0" style="width: 250px; scroll-snap-align: start;" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-member text-center p-3 border rounded shadow-sm bg-white">
+                        <div class="mb-3">
+                            <i class="bi bi-person-circle" style="font-size: 64px; color: #6f42c1;"></i>
+                        </div>
+                        <div class="member-info">
+                            <h5 class="mb-1">@item.Name</h5>
+                            <small class="text-muted">@item.Subject</small>
+                            <p class="mt-2">@item.Message</p>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>

@@ -1,0 +1,282 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Index - Siko Stor</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <!-- Favicons -->
+    <link href="~/assets/img/favicon.png" rel="icon">
+    <link href="~/assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="~/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="~/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="~/assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="~/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="~/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <!-- Main CSS File -->
+    <link href="~/assets/css/main.css" rel="stylesheet">
+
+</head>
+
+<body class="index-page">
+
+    <!-- ======= Header ======= -->
+    <header id="header" class="header d-flex align-items-center fixed-top">
+        <div class="container-fluid container-xl d-flex justify-content-between align-items-center">
+
+            <!-- اللوجو أو اسم الموقع -->
+            <h1 class="sitename m-0">الصفا ستور</h1>
+
+            <!-- العناصر في النص -->
+            <nav id="navmenu" class="navmenu mx-auto">
+                <ul class="d-flex justify-content-center mb-0">
+                    <li><a asp-controller="Home" asp-action="Index" >الرئيسيه</a></li>
+                    <li><a asp-controller="Category" asp-action="Index">الاقسام</a></li>
+                    <li>
+                        <a class="btn btn-outline-primary ms-2" href="/Cart">🛒 عرض السلة</a>
+                    </li>
+                    <li><a href="#team">تواصل معا</a></li>
+                </ul>
+                <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+            </nav>
+
+            <!-- تسجيل الدخول على اليمين -->
+            <div class="auth-links ms-auto">
+                <partial name="_LoginPartial" />
+            </div>
+
+        </div>
+    </header>
+
+    <!-- End Header -->
+
+    <main class="main">
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero section accent-background">
+
+            <div class="container">
+                <div class="row gy-4">
+                    <div class="col-lg-6 order-2 order-lg-1 d-flex flex-column justify-content-center">
+                        <h1>افضل تجربة تسوق مع الصفا ستور</h1>
+                        <p>منتجات متنوعه ,جوده عالية ,وخدمة سريعة</p>
+                        
+                    </div>
+                    <div class="col-lg-6 order-1 order-lg-2 hero-img">
+                        <img src="/assets/img/hero-img.png" class="img-fluid animated" alt="">
+
+                    </div>
+                </div>
+            </div>
+
+        </section><!-- /Hero Section -->
+
+
+
+        <!-- End Hero Section -->
+       
+
+    </main>
+    @RenderBody()
+    <!-- Contact Info Section -->
+    <section  id="team" class="team section">
+        <div class="container section-title" data-aos="fade-up">
+            <h2>تواصل معا</h2>
+            <p>عبر</p>
+            
+        </div>
+
+        <div class="container">
+            <div class="row text-center gy-4 justify-content-center">
+
+                <!-- Address -->
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="info-item" data-aos="fade-up" data-aos-delay="100">
+                        <i class="bi bi-geo-alt"></i>
+                        <h3>Address</h3>
+                        <p>A108 Adam Street</p>
+                        <p>New York, NY</p>
+                    </div>
+                </div>
+
+                <!-- Call Us -->
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="info-item" data-aos="fade-up" data-aos-delay="200">
+                        <i class="bi bi-telephone"></i>
+                        <h3>Call Us</h3>
+                        <p>+1 5589 55488 55</p>
+                        <p>+1 6678 254445 41</p>
+                    </div>
+                </div>
+
+                <!-- Email Us -->
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="info-item" data-aos="fade-up" data-aos-delay="300">
+                        <i class="bi bi-envelope"></i>
+                        <h3>Email</h3>
+                        <p>info@example.com</p>
+                        <p>contact@example.com</p>
+                    </div>
+                </div>
+
+                <!-- Open Hours -->
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="info-item" data-aos="fade-up" data-aos-delay="400">
+                        <i class="bi bi-clock"></i>
+                        <h3>Hours</h3>
+                        <p>Mon - Fri</p>
+                        <p>9:00AM - 5:00PM</p>
+                    </div>
+                </div>
+
+                <!-- Facebook -->
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="info-item" data-aos="fade-up" data-aos-delay="500">
+                        <i class="bi bi-facebook"></i>
+                        <h3>Facebook</h3>
+                        
+                        <p>Follow us</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ✅ CSS داخل <style> أو ملف خارجي -->
+    <style>
+        .info-section {
+            background-color: #f8f3fd; /* خلفية بنفسجي فاتح */
+            border-radius: 12px;
+        }
+
+        .info-item {
+            background-color: #fff;
+            border: 1px solid #e5d8fa;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(111, 66, 193, 0.1);
+            transition: all 0.3s ease-in-out;
+            height: 100%;
+        }
+
+            .info-item:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 4px 15px rgba(111, 66, 193, 0.25);
+            }
+
+            .info-item i {
+                font-size: 32px;
+                color: #6f42c1;
+                margin-bottom: 10px;
+            }
+
+            .info-item h3 {
+                font-size: 16px;
+                color: #6f42c1;
+                margin-bottom: 10px;
+                font-weight: 600;
+            }
+
+            .info-item p {
+                margin: 0;
+                color: #555;
+                font-size: 14px;
+            }
+    </style>
+
+    <!-- ======= Footer ======= -->
+    <footer id="footer" class="footer accent-background">
+
+        <div class="container footer-top">
+            <div class="row gy-4">
+                <div class="col-lg-5 col-md-12 footer-about">
+                    <a href="~/index.html" class="logo d-flex align-items-center">
+                        <span class="sitename">Siko Stor</span>
+                    </a>
+                    <p>Cras fermentum odio eu feugiat. Justo eget magna derita valies darta mare fermentum iaculis.</p>
+                    <div class="social-links d-flex mt-4">
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-6 footer-links">
+                    <h4>Useful Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Terms of service</a></li>
+                        <li><a href="#">Privacy policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-6 footer-links">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="#">Web Design</a></li>
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Product Management</a></li>
+                        <li><a href="#">Marketing</a></li>
+                        <li><a href="#">Graphic Design</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
+                    <h4>Contact Us</h4>
+                    <p>A108 Adam Street</p>
+                    <p>New York, NY 535022</p>
+                    <p>United States</p>
+                    <p class="mt-4"><strong>Phone:</strong> <span>+1 5589 55488 55</span></p>
+                    <p><strong>Email:</strong> <span>info@example.com</span></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="container copyright text-center mt-4">
+            <p>© <span>Copyright</span> <strong class="px-1 sitename">Siko Stor</strong> <span>All Rights Reserved</span></p>
+            <div class="credits">
+                Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+            </div>
+        </div>
+    </footer>
+    <!-- End Footer -->
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+        <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="~/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="~/assets/vendor/php-email-form/validate.js"></script>
+    <script src="~/assets/vendor/aos/aos.js"></script>
+    <script src="~/assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="~/assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="~/assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="~/assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+    <script src="~/assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="~/assets/js/main.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+
+</html>

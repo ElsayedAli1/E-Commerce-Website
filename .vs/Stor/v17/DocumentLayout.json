@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\MVCProjects\\Stor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|e:\\mvcprojects\\stor\\stor\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|solutionrelative:stor\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|e:\\mvcprojects\\stor\\stor\\views\\reveiw\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|solutionrelative:stor\\views\\reveiw\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|e:\\mvcprojects\\stor\\stor\\views\\product\\listbycategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|solutionrelative:stor\\views\\product\\listbycategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|e:\\mvcprojects\\stor\\stor\\views\\category\\new.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|solutionrelative:stor\\views\\category\\new.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|e:\\mvcprojects\\stor\\stor\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|solutionrelative:stor\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|e:\\mvcprojects\\stor\\stor\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|solutionrelative:stor\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|e:\\mvcprojects\\stor\\stor\\controllers\\reveiwcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|solutionrelative:stor\\controllers\\reveiwcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|e:\\mvcprojects\\stor\\stor\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|solutionrelative:stor\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|e:\\mvcprojects\\stor\\stor\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|solutionrelative:stor\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|e:\\mvcprojects\\stor\\stor\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|solutionrelative:stor\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|e:\\mvcprojects\\stor\\stor\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|solutionrelative:stor\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|e:\\mvcprojects\\stor\\stor\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C41EEEA0-4EFA-462F-B3BF-2519F43CCD5B}|Stor\\Stor.csproj|solutionrelative:stor\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\MVCProjects\\Stor\\Stor\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Stor\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\MVCProjects\\Stor\\Stor\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Stor\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8BAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T08:24:49.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\MVCProjects\\Stor\\Stor\\Views\\Reveiw\\Index.cshtml",
+              "RelativeDocumentMoniker": "Stor\\Views\\Reveiw\\Index.cshtml",
+              "ToolTip": "E:\\MVCProjects\\Stor\\Stor\\Views\\Reveiw\\Index.cshtml",
+              "RelativeToolTip": "Stor\\Views\\Reveiw\\Index.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABMAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T08:24:35.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ListByCategory.cshtml",
+              "DocumentMoniker": "E:\\MVCProjects\\Stor\\Stor\\Views\\Product\\ListByCategory.cshtml",
+              "RelativeDocumentMoniker": "Stor\\Views\\Product\\ListByCategory.cshtml",
+              "ToolTip": "E:\\MVCProjects\\Stor\\Stor\\Views\\Product\\ListByCategory.cshtml",
+              "RelativeToolTip": "Stor\\Views\\Product\\ListByCategory.cshtml",
+              "ViewState": "AgIAAMEAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T08:24:23.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "New.cshtml",
+              "DocumentMoniker": "E:\\MVCProjects\\Stor\\Stor\\Views\\Category\\New.cshtml",
+              "RelativeDocumentMoniker": "Stor\\Views\\Category\\New.cshtml",
+              "ToolTip": "E:\\MVCProjects\\Stor\\Stor\\Views\\Category\\New.cshtml",
+              "RelativeToolTip": "Stor\\Views\\Category\\New.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAYAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T08:24:09.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\MVCProjects\\Stor\\Stor\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Stor\\Views\\Category\\Index.cshtml",
+              "ToolTip": "E:\\MVCProjects\\Stor\\Stor\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Stor\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T08:23:58.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\MVCProjects\\Stor\\Stor\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "Stor\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "E:\\MVCProjects\\Stor\\Stor\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "Stor\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAABIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T08:23:45.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReveiwController.cs",
+              "DocumentMoniker": "E:\\MVCProjects\\Stor\\Stor\\Controllers\\ReveiwController.cs",
+              "RelativeDocumentMoniker": "Stor\\Controllers\\ReveiwController.cs",
+              "ToolTip": "E:\\MVCProjects\\Stor\\Stor\\Controllers\\ReveiwController.cs",
+              "RelativeToolTip": "Stor\\Controllers\\ReveiwController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:23:18.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "E:\\MVCProjects\\Stor\\Stor\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Stor\\Controllers\\ProductController.cs",
+              "ToolTip": "E:\\MVCProjects\\Stor\\Stor\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Stor\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAA4AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:23:05.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\MVCProjects\\Stor\\Stor\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Stor\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\MVCProjects\\Stor\\Stor\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Stor\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:22:57.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "E:\\MVCProjects\\Stor\\Stor\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Stor\\Controllers\\CategoryController.cs",
+              "ToolTip": "E:\\MVCProjects\\Stor\\Stor\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Stor\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAAMAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:22:43.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "E:\\MVCProjects\\Stor\\Stor\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Stor\\Controllers\\CartController.cs",
+              "ToolTip": "E:\\MVCProjects\\Stor\\Stor\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Stor\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:22:30.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\MVCProjects\\Stor\\Stor\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Stor\\Controllers\\AccountController.cs",
+              "ToolTip": "E:\\MVCProjects\\Stor\\Stor\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Stor\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:22:27.903Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
